@@ -1,0 +1,50 @@
+/* pullGame.css */
+
+
+.gameContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 20px;
+}
+
+.dialogSection {
+  display: flex
+  ;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      position: relative;
+}
+
+.characterImage {
+  width: 150px;
+
+  margin-right: 10px;
+
+}
+
+.dialogBox {
+  background: rgba(34, 33, 57, 0.492);
+
+  border-radius: 15px;
+  padding: 20px;
+  max-width: 600px;
+  height: 20vh;
+flex:1;
+  box-shadow: 0 4px 8px rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.dialogText {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  text-align: center;
+  color: #fff;
+  letter-spacing: 1px;
+  white-space: pre-line; /* Retain formatting */
+}
