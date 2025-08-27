@@ -13,7 +13,7 @@ const GoldenCard = ({  onReset }) => {
     <div className="golden-card">
       🎉 Congratulations! You won a Golden Card! Redeem your free cookie 🍪.
       <br></br>
-        <button onClick={onReset}>🔄 Reset Game</button>
+        <button  className="reset-button"  onClick={onReset}>🔄 Reset Game</button>
     </div>
   );
 };

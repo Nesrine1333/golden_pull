@@ -48,3 +48,27 @@ flex:1;
   letter-spacing: 1px;
   white-space: pre-line; /* Retain formatting */
 }
+
+.reset-button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  transition: all 0.2s ease-in-out;
+}
+
+.reset-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 10px rgba(0,0,0,0.25);
+  background: linear-gradient(90deg, #00f2fe 0%, #4facfe 100%);
+}
+
+.reset-button:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 5px rgba(0,0,0,0.2);
+}

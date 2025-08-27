@@ -52,7 +52,7 @@ const Question = ({ questions, onReset }) => {
       </div>
       {feedback && <p>{feedback}</p>}
       {feedback && (
-        <button onClick={onReset}>🔄 Reset Game</button>
+        <button  className="reset-button"  onClick={onReset}>🔄 Reset Game</button>
       )}
     </div>
   );
